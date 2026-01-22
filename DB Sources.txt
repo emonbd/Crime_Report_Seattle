@@ -1,0 +1,5 @@
+Austin: https://data.austintexas.gov/Public-Safety/Crime-Reports/fdj4-gpfu/data_preview
+Dallas: https://www.dallasopendata.com/Public-Safety/Police-Incidents/qv6i-rri7/data_preview
+Seattle: https://data.seattle.gov/Public-Safety/SPD-Crime-Data-2008-Present/tazs-3rd5/data_preview
+Phoenix: https://www.phoenixopendata.com/dataset/crime-data
+San Francisco: https://data.sfgov.org/Public-Safety/Police-Department-Incident-Reports-Historical-2003/tmnf-yvry/explore/query/SELECT%0A%20%20%60pdid%60%2C%0A%20%20%60incidntnum%60%2C%0A%20%20%60incident_code%60%2C%0A%20%20%60category%60%2C%0A%20%20%60descript%60%2C%0A%20%20%60dayofweek%60%2C%0A%20%20%60date%60%2C%0A%20%20%60time%60%2C%0A%20%20%60pddistrict%60%2C%0A%20%20%60resolution%60%2C%0A%20%20%60address%60%2C%0A%20%20%60x%60%2C%0A%20%20%60y%60%2C%0A%20%20%60location%60%0AWHERE%0A%20%20%60date%60%0A%20%20%20%20BETWEEN%20%222006-01-01T22%3A15%3A55%22%20%3A%3A%20floating_timestamp%0A%20%20%20%20AND%20%222016-12-31T22%3A15%3A55%22%20%3A%3A%20floating_timestamp/page/filter
